@@ -109,12 +109,14 @@ The model file `MagPT_399168.pth` is included in this repository.
 ## Citation
 
 ```bibtex
-@article{magpt,
-  title   = {TBD},
-  author  = {TBD},
-  journal = {arXiv preprint arXiv:XXXX.XXXXX},
-  year    = {TBD},
-  url     = {https://arxiv.org/abs/XXXX.XXXXX}
+@misc{MagPT2026,
+      title={Atomistic prediction of magnetic behaviour across chemistry, structure and temperature}, 
+      author={Ruosong Shi and Chengbing Chen and Bicheng Liu and Daye Zheng and Duo Zhang and Zhengtao Huang and Teng Yang and Zefeng Cai and Xingliang Peng and Xinzijian Liu and Shenshen Yan and Xueqing Zhao and Jianbo Wang and Bin Liu and Han Wang and Ke Wang and Liuliu Han and Ben Xu},
+      year={2026},
+      eprint={2610.24407},
+      archivePrefix={arXiv},
+      primaryClass={cond-mat.mtrl-sci},
+      url={https://arxiv.org/abs/2610.24407}, 
 }
 ```
 
